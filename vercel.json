@@ -1,0 +1,27 @@
+{
+    "buildCommand": "npm run build:client",
+    "outputDirectory": "client/dist",
+    "framework": "vite",
+    "rewrites": [
+        {
+            "source": "/api/admin/(.*)",
+            "destination": "/api/admin.js"
+        },
+        {
+            "source": "/api/payroll/(.*)",
+            "destination": "/api/payroll.js"
+        },
+        {
+            "source": "/api/commissions/(.*)",
+            "destination": "/api/commissions.js"
+        },
+        {
+            "source": "/api/billing/(.*)",
+            "destination": "/api/billing.js"
+        },
+        {
+            "source": "/(.*)",
+            "destination": "/index.html"
+        }
+    ]
+}

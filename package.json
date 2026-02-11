@@ -1,0 +1,14 @@
+{
+    "name": "immoral-finance-root",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "workspaces": [
+        "client",
+        "services/*"
+    ],
+    "scripts": {
+        "install-all": "npm install",
+        "build:client": "cd client && npm run build"
+    }
+}
